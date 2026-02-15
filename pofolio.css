@@ -1,0 +1,140 @@
+.navbar{
+background-image: url(https://i.pinimg.com/736x/44/06/b2/4406b28e0c5b5f06dd42961d8c4fbaae.jpg);
+color: rgb(212, 76, 164);
+display: flex;
+align-items: space-between;
+background-repeat: repeat;
+padding: 10px 30px;
+}
+body{
+    background-color:pink;
+    
+    background-repeat: repeat;
+    color: rgb(15, 22, 23);
+}
+.logo img{
+height: 100px;
+width: 900;
+transition: 0.3s ease;
+box-shadow: 0 4px 10px rgb(rgb(144, 64, 64), rgb(128, 0, 51), rgb(255, 0, 162));
+gap: 10px;
+}
+.logo img:hover{
+transform: scale(1.1);
+}
+.menu {
+list-style: none ;
+list-style-type: none;
+display: flex;
+gap: 230px;
+justify-content:center ;
+padding: 20px;
+background-color: #d23b3b;
+border-radius: 20px;
+color: white;
+text-decoration: bold;
+font-weight: 2px 2px 5px black;
+box-shadow: 0 6px 15px rgb(rgb(155, 71, 71), green, blue);
+  }
+.menu a {
+    text-decoration: none ;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.3s;
+  box-shadow: 0 10px 30px rgb(red, green, blue);
+}
+.menu a:hover{
+    color:#fa15a2;
+    transform: translateX(-3px);
+
+}
+
+/*FIN HEADER*/
+.container{
+    display: flex;
+    
+    align-items: center;
+    gap: 30px;
+    justify-content: center;
+}
+.container video{
+    width: 300px;
+    height: 250px;
+    border-radius: 50px;
+}
+.container h1{
+    font-family: 'poppins', sans-serif;
+    letter-spacing: 2px;
+    line-height: 1.8;
+
+
+}
+p{
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+section h1{
+    text-align: center;
+    text-decoration: underline;
+    background: radial-gradient(circle,white,pink,red);
+   
+}
+.container p{
+    font-size: 15px;
+}
+.item{
+    display: flex;
+    justify-content: center;
+
+
+}
+.max{
+    width: 200px;
+    background-color:gray;
+    height: 20px;
+    border-radius: 10px;
+  
+}
+.valeurHTML{
+    width: 70%;
+    height: 20px;
+    background-color: rgb(190, 102, 102);
+  justify-content: center;
+   
+}
+.valeurCSS{
+    width: 50%;
+    height: 20px;
+    background-color: rgb(176, 212, 211);
+justify-content: center;
+}
+.valeurALGO{
+     width: 40%;
+    height: 20px;
+    background-color: rgb(218, 192, 165);
+    justify-content: center;
+}
+.text{
+    display: flex;
+     text-align: center;
+    text-decoration: underline;
+    justify-content: center;
+}
+.text a {
+  background-color: aquamarine;  
+  color: blue;
+}
+.container a{
+    display: flex;
+    align-items: flex-start;
+    gap: 400px;
+}
+.reseaux{
+    display: flex;
+    flex-direction: column;
+}
+.formulaire{
+    background-image: url(https://i.pinimg.com/736x/72/19/64/7219645106bfa7099e2d4297a6642a7c.jpg);
+    margin-left: 400px;
+}
